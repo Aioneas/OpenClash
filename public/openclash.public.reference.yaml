@@ -29,6 +29,10 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Grok.png
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
+  - name: Antigravity
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Antigravity.png
+    type: select
+    proxies: [HK, Proxies, JP, SG, TW, US]
   - name: OpenAI
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/ChatGPT.png
     type: select

@@ -61,6 +61,7 @@ README.md
   - `Apple`
   - `X`
   - `Grok`（含 Grok Bot 的共享服务地址）
+  - `Antigravity`（默认 `HK`，规则先于通用 Google 分流）
   - `OpenAI`
   - `Claude`
   - `YouTube`

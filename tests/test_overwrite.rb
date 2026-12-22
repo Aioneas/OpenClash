@@ -33,7 +33,13 @@ Dir.mktmpdir('openclash-test-') do |dir|
     raise "#{name} provider is invalid" unless provider['type'] == 'http' && provider['behavior'] == 'classical' && provider['url'].end_with?('.clash.yaml')
   end
   rules = YAML.load_file(rules_path).fetch('rules')
-  raise 'new rules must precede existing rules' unless rules[0, 2] == ['RULE-SET,Grok,Grok', 'RULE-SET,X,X']
+  antigravity = groups.fetch('Antigravity')
+  raise 'invalid Antigravity policy' unless antigravity['type'] == 'select' &&
+    antigravity['proxies'] == %w[HK Proxies JP SG TW US] && antigravity['icon'].end_with?('/Antigravity.png')
+  raise 'invalid Antigravity provider' unless c.fetch('rule-providers').fetch('Antigravity').values_at('type', 'behavior', 'url') ==
+    ['http', 'classical', 'https://raw.githubusercontent.com/Aioneas/Surge/main/List/antigravity.clash.yaml']
+  raise 'service rules must precede generic providers' unless rules[0, 3] ==
+    ['RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
   raise 'final rule changed' unless rules.last == 'MATCH,Final'
   raise 'overwrite did not apply rules' unless c['rules'] == rules
   rules.grep(/^RULE-SET,/).each do |rule|

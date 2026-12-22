@@ -41,6 +41,7 @@ groups << {'name' => 'Google', 'type' => 'select', 'proxies' => ['Proxies', 'HK'
 groups << {'name' => 'Apple', 'type' => 'select', 'proxies' => ['Proxies', 'DIRECT', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'X', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Grok', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => 'Antigravity', 'type' => 'select', 'proxies' => ['HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'OpenAI', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Claude', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'DeepSeek', 'type' => 'select', 'proxies' => ['Proxies', 'DIRECT', 'HK', 'JP', 'SG', 'TW', 'US']}
@@ -73,6 +74,7 @@ group_icons = {
   "Apple" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Apple.png",
   "X" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/X.png",
   "Grok" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Grok.png",
+  "Antigravity" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Antigravity.png",
   "OpenAI" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/ChatGPT.png",
   "Claude" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/claude.png",
   "DeepSeek" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/DeepSeek.png?v=20260428a",
@@ -123,6 +125,7 @@ value['rule-providers'] = {
   'GitHub' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/GitHub.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/github.clash.yaml','interval'=>86400},
   'X' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/X.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/x.clash.yaml','interval'=>86400},
   'Grok' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Grok.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/grok-service.clash.yaml','interval'=>86400},
+  'Antigravity' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Antigravity.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/antigravity.clash.yaml','interval'=>86400},
   'OpenAI' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/OpenAI.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/openai.clash.yaml','interval'=>86400},
   'Claude' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Claude.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/claude.clash.yaml','interval'=>86400},
   'DeepSeek' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/DeepSeek.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/deepseek.clash.yaml','interval'=>86400},

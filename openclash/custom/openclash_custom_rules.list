@@ -1,4 +1,5 @@
 rules:
+  - RULE-SET,Antigravity,Antigravity
   - RULE-SET,Grok,Grok
   - RULE-SET,X,X
   - RULE-SET,YouTube,YouTube
