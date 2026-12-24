@@ -38,8 +38,16 @@ Dir.mktmpdir('openclash-test-') do |dir|
     antigravity['proxies'] == %w[HK Proxies JP SG TW US] && antigravity['icon'].end_with?('/Antigravity.png')
   raise 'invalid Antigravity provider' unless c.fetch('rule-providers').fetch('Antigravity').values_at('type', 'behavior', 'url') ==
     ['http', 'classical', 'https://raw.githubusercontent.com/Aioneas/Surge/main/List/antigravity.clash.yaml']
-  raise 'service rules must precede generic providers' unless rules[0, 3] ==
-    ['RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
+  raise 'iOS update must use REJECT' unless groups.fetch('BlockiOSUpdate')['proxies'] == %w[REJECT]
+  raise 'Apple Intelligence must default to US' unless groups.fetch('Apple Intelligence')['proxies'] == %w[US Proxies HK JP SG TW]
+  %w[BlockiOSUpdate AppleIntelligence].each do |service|
+    provider = c.fetch('rule-providers').fetch(service)
+    raise "invalid #{service} remote provider" unless provider.values_at('type', 'behavior', 'format', 'url') ==
+      ['http', 'classical', 'text', "https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/#{service}.list"]
+  end
+  raise 'service rules must precede generic providers' unless rules[0, 5] ==
+    ['RULE-SET,BlockiOSUpdate,BlockiOSUpdate', 'RULE-SET,AppleIntelligence,Apple Intelligence',
+      'RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
   raise 'final rule changed' unless rules.last == 'MATCH,Final'
   raise 'overwrite did not apply rules' unless c['rules'] == rules
   rules.grep(/^RULE-SET,/).each do |rule|

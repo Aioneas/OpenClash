@@ -59,6 +59,8 @@ README.md
   - `Final`
   - `Google`
   - `Apple`
+  - `BlockiOSUpdate`（`REJECT`）
+  - `Apple Intelligence`（默认 `US`）
   - `X`
   - `Grok`（含 Grok Bot 的共享服务地址）
   - `Antigravity`（默认 `HK`，规则先于通用 Google 分流）
@@ -206,7 +208,7 @@ OpenClash 在处理配置时会自动调用：
 - `openclash/custom/aioneas_openclash_overwrite.rb`：OpenClash 侧 `proxy-groups` + `rule-providers`
 - `openclash/custom/openclash_custom_rules.list`：最终规则顺序
 - `public/openclash.public.reference.yaml`：公开参考配置
-- `docs/rule-providers.csv`：规则映射清单
+- `docs/rule-providers.csv`：规则映射清单。iOS 更新和 Apple Intelligence 直接订阅 ddgksf2013 的远程文本规则，两条规则优先匹配。
 - `README.md` / `docs/MAINTENANCE.md`：维护说明
 
 ### 规则内容变更
