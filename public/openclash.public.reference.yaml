@@ -24,7 +24,7 @@ proxy-groups:
   - name: BlockiOSUpdate
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BlockiOSUpdate.png
   - name: Apple Intelligence
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/AppleIntelligence.png
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/AppleIntelligence.png?v=siri-ai
   - name: X
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/X.png
     type: select
