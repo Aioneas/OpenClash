@@ -39,8 +39,8 @@ groups << {
 groups << {'name' => 'Final', 'type' => 'select', 'proxies' => ['Proxies', 'DIRECT']}
 groups << {'name' => 'Google', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Apple', 'type' => 'select', 'proxies' => ['Proxies', 'DIRECT', 'HK', 'JP', 'SG', 'TW', 'US']}
-groups << {'name' => 'BlockiOSUpdate', 'type' => 'select', 'proxies' => ['REJECT']}
 groups << {'name' => 'Apple Intelligence', 'type' => 'select', 'proxies' => ['US', 'Proxies', 'HK', 'JP', 'SG', 'TW']}
+groups << {'name' => 'Apple News', 'type' => 'select', 'proxies' => ['US', 'Proxies', 'HK', 'JP', 'SG', 'TW']}
 groups << {'name' => 'X', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Grok', 'type' => 'select', 'proxies' => ['Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Antigravity', 'type' => 'select', 'proxies' => ['HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
@@ -66,6 +66,7 @@ groups << {'name' => 'Economist', 'type' => 'select', 'proxies' => ['SG', 'Proxi
 groups << {'name' => 'NewYorkTimes', 'type' => 'select', 'proxies' => ['SG', 'Proxies', 'HK', 'JP', 'TW', 'US', 'DIRECT']}
 groups << {'name' => 'Caixin', 'type' => 'select', 'proxies' => ['SG', 'Proxies', 'HK', 'JP', 'TW', 'US', 'DIRECT']}
 groups << {'name' => 'Speedtest', 'type' => 'select', 'proxies' => ['DIRECT', 'Proxies', 'HK', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => 'BlockiOSUpdate', 'type' => 'select', 'proxies' => ['REJECT', 'DIRECT']}
 %w[HK JP SG TW US PH].each do |region|
   groups << {'name' => region, 'type' => 'select', 'proxies' => region_names[region]}
 end
@@ -76,6 +77,7 @@ group_icons = {
   "Apple" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Apple.png",
   "BlockiOSUpdate" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BlockiOSUpdate.png",
   "Apple Intelligence" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/AppleIntelligence.png?v=siri-ai",
+  "Apple News" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Apple_News.png",
   "X" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/X.png",
   "Grok" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Grok.png",
   "Antigravity" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Antigravity.png",
@@ -143,6 +145,7 @@ value['rule-providers'] = {
   'Apple' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Apple.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/apple.clash.yaml','interval'=>86400},
   'BlockiOSUpdate' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/BlockiOSUpdate.list','url'=>'https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/BlockiOSUpdate.list','interval'=>86400},
   'AppleIntelligence' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/AppleIntelligence.list','url'=>'https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list','interval'=>86400},
+  'AppleNews' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/AppleNews.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/apple-news-ios.list','interval'=>86400},
   'Speedtest' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Speedtest.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/speedtest.clash.yaml','interval'=>86400},
   'Global' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Global.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/global.clash.yaml','interval'=>86400},
   'Pixiv' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Pixiv.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/pixiv.clash.yaml','interval'=>86400},

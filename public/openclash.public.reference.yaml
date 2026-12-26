@@ -21,10 +21,14 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Apple.png
     type: select
     proxies: [Proxies, DIRECT, HK, JP, SG, TW, US]
-  - name: BlockiOSUpdate
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BlockiOSUpdate.png
   - name: Apple Intelligence
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/AppleIntelligence.png?v=siri-ai
+    type: select
+    proxies: [US, Proxies, HK, JP, SG, TW]
+  - name: Apple News
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Apple_News.png
+    type: select
+    proxies: [US, Proxies, HK, JP, SG, TW]
   - name: X
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/X.png
     type: select
@@ -45,6 +49,10 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/claude.png
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
+  - name: DeepSeek
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/DeepSeek.png?v=20260428a
+    type: select
+    proxies: [Proxies, DIRECT, HK, JP, SG, TW, US]
   - name: YouTube
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/YouTube.png
     type: select
@@ -121,6 +129,10 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Speedtest.png
     type: select
     proxies: [DIRECT, Proxies, HK, JP, SG, TW, US]
+  - name: BlockiOSUpdate
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BlockiOSUpdate.png
+    type: select
+    proxies: [REJECT, DIRECT]
   - name: HK
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Hong_Kong.png
     type: select

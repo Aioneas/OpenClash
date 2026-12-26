@@ -26,6 +26,13 @@ Dir.mktmpdir('openclash-test-') do |dir|
   raise 'DNS or IPv6 changed' unless c['dns'] == source['dns'] && c['ipv6'] == false
   raise 'unexpected oc-cn-domain provider' if c.fetch('rule-providers').key?('oc-cn-domain')
   groups = c.fetch('proxy-groups').to_h { |g| [g.fetch('name'), g] }
+  reference = YAML.load_file(File.join(root, 'public/openclash.public.reference.yaml')).fetch('proxy-groups')
+  raise 'reference group order differs from generated config' unless reference.map { |g| g['name'] } == groups.keys
+  reference.each do |group|
+    name = group['name']
+    next if %w[Proxies HK JP SG TW US PH].include?(name)
+    raise "reference group differs: #{name}" unless group == groups.fetch(name)
+  end
   raise 'some groups lack icons' unless groups.values.all? { |g| g['icon'].to_s.start_with?('https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/') }
   %w[X Grok].each do |name|
     raise "#{name} group missing" unless groups[name] && groups[name]['proxies'] == %w[Proxies HK JP SG TW US]
@@ -38,16 +45,21 @@ Dir.mktmpdir('openclash-test-') do |dir|
     antigravity['proxies'] == %w[HK Proxies JP SG TW US] && antigravity['icon'].end_with?('/Antigravity.png')
   raise 'invalid Antigravity provider' unless c.fetch('rule-providers').fetch('Antigravity').values_at('type', 'behavior', 'url') ==
     ['http', 'classical', 'https://raw.githubusercontent.com/Aioneas/Surge/main/List/antigravity.clash.yaml']
-  raise 'iOS update must use REJECT' unless groups.fetch('BlockiOSUpdate')['proxies'] == %w[REJECT]
+  update = groups.fetch('BlockiOSUpdate')
+  raise 'invalid update selector' unless update['type'] == 'select' && update['proxies'] == %w[REJECT DIRECT]
+  raise 'update selector must follow business groups' unless groups.keys.last(7) == %w[BlockiOSUpdate HK JP SG TW US PH]
   raise 'Apple Intelligence must default to US' unless groups.fetch('Apple Intelligence')['proxies'] == %w[US Proxies HK JP SG TW]
+  raise 'Apple News must default to US' unless groups.fetch('Apple News')['proxies'] == %w[US Proxies HK JP SG TW]
+  raise 'invalid Apple News provider' unless c.fetch('rule-providers').fetch('AppleNews').values_at('format', 'url') ==
+    ['text', 'https://raw.githubusercontent.com/Aioneas/Surge/main/List/apple-news-ios.list']
   %w[BlockiOSUpdate AppleIntelligence].each do |service|
     provider = c.fetch('rule-providers').fetch(service)
     raise "invalid #{service} remote provider" unless provider.values_at('type', 'behavior', 'format', 'url') ==
       ['http', 'classical', 'text', "https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/#{service}.list"]
   end
-  raise 'service rules must precede generic providers' unless rules[0, 5] ==
+  raise 'service rules must precede generic providers' unless rules[0, 6] ==
     ['RULE-SET,BlockiOSUpdate,BlockiOSUpdate', 'RULE-SET,AppleIntelligence,Apple Intelligence',
-      'RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
+      'RULE-SET,AppleNews,Apple News', 'RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
   raise 'final rule changed' unless rules.last == 'MATCH,Final'
   raise 'overwrite did not apply rules' unless c['rules'] == rules
   rules.grep(/^RULE-SET,/).each do |rule|

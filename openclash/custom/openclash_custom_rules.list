@@ -1,6 +1,7 @@
 rules:
   - RULE-SET,BlockiOSUpdate,BlockiOSUpdate
   - RULE-SET,AppleIntelligence,Apple Intelligence
+  - RULE-SET,AppleNews,Apple News
   - RULE-SET,Antigravity,Antigravity
   - RULE-SET,Grok,Grok
   - RULE-SET,X,X

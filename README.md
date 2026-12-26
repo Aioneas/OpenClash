@@ -59,8 +59,8 @@ README.md
   - `Final`
   - `Google`
   - `Apple`
-  - `BlockiOSUpdate`（`REJECT`）
   - `Apple Intelligence`（默认 `US`）
+  - `Apple News`（默认 `US`，使用 iOS 专用域名清单）
   - `X`
   - `Grok`（含 Grok Bot 的共享服务地址）
   - `Antigravity`（默认 `HK`，规则先于通用 Google 分流）
@@ -83,6 +83,9 @@ README.md
   - `NewYorkTimes`
   - `Caixin`
   - `Speedtest`
+  - `BlockiOSUpdate`（默认 `REJECT`，需要更新时选 `DIRECT`）
+
+系统更新策略组位于业务组末尾、地区组之前。更新规则仍在首位，优先于通用 Apple 分流。
 
 ---
 
