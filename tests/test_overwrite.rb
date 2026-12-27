@@ -33,7 +33,7 @@ Dir.mktmpdir('openclash-test-') do |dir|
     next if %w[Proxies HK JP SG TW US PH].include?(name)
     raise "reference group differs: #{name}" unless group == groups.fetch(name)
   end
-  raise 'some groups lack icons' unless groups.values.all? { |g| g['icon'].to_s.start_with?('https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/') }
+  raise 'some groups lack icons' unless groups.values.all? { |g| g['icon'].to_s.match?(%r{\Ahttps://raw\.githubusercontent\.com/Aioneas/Surge/(?:refs/heads/)?main/Icon/}) }
   %w[X Grok].each do |name|
     raise "#{name} group missing" unless groups[name] && groups[name]['proxies'] == %w[Proxies HK JP SG TW US]
     provider = c.fetch('rule-providers').fetch(name)
@@ -57,7 +57,7 @@ Dir.mktmpdir('openclash-test-') do |dir|
   direct_apps.each do |name, (label, slug)|
     group = groups.fetch(label)
     raise "invalid #{name} policy" unless group['type'] == 'select' && group['proxies'].first == 'DIRECT'
-    raise "invalid #{name} icon" unless group['icon'].end_with?("/Icon/#{name}.png?v=glyph2")
+    raise "invalid #{name} icon" unless group['icon'] == "https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/#{name}.png?v=glyph2"
     provider = c.fetch('rule-providers').fetch(name)
     raise "invalid #{name} provider" unless provider.values_at('type', 'behavior', 'format', 'url', 'interval') ==
       ['http', 'classical', 'text', "https://raw.githubusercontent.com/Aioneas/Surge/main/List/#{slug}.list", 86400]
