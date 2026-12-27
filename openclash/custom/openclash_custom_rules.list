@@ -45,7 +45,8 @@ rules:
   - RULE-SET,Speedtest,Speedtest
   - RULE-SET,Global,Proxies
   - RULE-SET,Pixiv,JP
-  - RULE-SET,China,DIRECT
   - RULE-SET,Lan,DIRECT
-  - GEOIP,CN,DIRECT
+  - RULE-SET,ChinaDomain,DIRECT
+  - RULE-SET,ChinaIP,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT,no-resolve
   - MATCH,Final

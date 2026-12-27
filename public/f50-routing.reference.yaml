@@ -1,0 +1,33 @@
+# F50 合并示例。依赖已有的 Proxies 和 Final 策略组。
+# 保留原有海外 DoH、应用专用解析策略和 DNS 拦截规则。
+# 将下方条目合并在已有 nameserver-policy 的末尾。请勿替换整个 dns 段。
+# 面板按最终出口测速
+# DIRECT  https://connect.rom.miui.com/generate_204
+# 代理    https://www.gstatic.com/generate_204
+dns:
+  nameserver-policy:
+    rule-set:iCNdomain:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://1.12.12.12/dns-query#DIRECT
+rule-providers:
+  iCNdomain:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./rules/CNdomain-Clash.mrs
+    type: http
+    url: https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-ruleset/cn.mrs
+    proxy: Proxies
+  iCNip:
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./rules/CNip-Clash.mrs
+    type: http
+    url: https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-ruleset/cnip.mrs
+    proxy: Proxies
+# 仅展示规则尾部。所有应用专用规则均应排在前面。
+rules:
+  - RULE-SET,iCNdomain,DIRECT
+  - RULE-SET,iCNip,DIRECT,no-resolve
+  - MATCH,Final

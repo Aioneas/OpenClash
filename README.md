@@ -41,6 +41,12 @@ README.md
 
 ---
 
+## 大陆直连和 DNS
+
+应用规则和局域网规则优先。接下来按 DustinWin 的 `cn.mrs` 域名库、`cnip.mrs` 地址库和本地 GeoIP 判断大陆直连，其余交给 `Final`。地址规则使用 `no-resolve`，不会为了匹配 IP 额外查询 DNS。覆写脚本保留设备自己的 DNS 设置。
+
+F50 可参考[分流示例](public/f50-routing.reference.yaml)合并已有规则。直连测速使用小米，代理测速使用 Google。面板控制测速请求，配置文件里的规则只决定流量去向。
+
 ## 当前迁移范围
 
 已迁移的核心能力：

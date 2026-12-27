@@ -32,7 +32,7 @@ else
 fi
 
 echo "[4/5] rule-provider and rule consistency"
-required_providers="BlockiOSUpdate AppleIntelligence AppleNews X Muse Facebook Grok Antigravity YouTube Disney HBOMax Netflix Bahamut BiliBili Spotify Steam Telegram Google Microsoft GitHub OpenAI Claude DeepSeek PayPal Link WeChat QQ Pinduoduo Fanqie Xiaohongshu Vistopia Douyin Alipay MiHome WeRead BOC ABCChina CMBLife WSJ Economist NewYorkTimes Caixin Apple Speedtest Global Pixiv China Lan"
+required_providers="BlockiOSUpdate AppleIntelligence AppleNews X Muse Facebook Grok Antigravity YouTube Disney HBOMax Netflix Bahamut BiliBili Spotify Steam Telegram Google Microsoft GitHub OpenAI Claude DeepSeek PayPal Link WeChat QQ Pinduoduo Fanqie Xiaohongshu Vistopia Douyin Alipay MiHome WeRead BOC ABCChina CMBLife WSJ Economist NewYorkTimes Caixin Apple Speedtest Global Pixiv ChinaDomain ChinaIP Lan"
 
 for name in $required_providers; do
   grep -q "'$name' =>" openclash/custom/aioneas_openclash_overwrite.rb || {

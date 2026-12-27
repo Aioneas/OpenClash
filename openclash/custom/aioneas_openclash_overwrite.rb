@@ -191,7 +191,8 @@ value['rule-providers'] = {
   'Speedtest' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Speedtest.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/speedtest.clash.yaml','interval'=>86400},
   'Global' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Global.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/global.clash.yaml','interval'=>86400},
   'Pixiv' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Pixiv.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/pixiv.clash.yaml','interval'=>86400},
-  'China' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/China.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/china.clash.yaml','interval'=>86400},
+  'ChinaDomain' => {'type'=>'http','behavior'=>'domain','format'=>'mrs','path'=>'./rule_provider/ChinaDomain.mrs','url'=>'https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-ruleset/cn.mrs','interval'=>86400},
+  'ChinaIP' => {'type'=>'http','behavior'=>'ipcidr','format'=>'mrs','path'=>'./rule_provider/ChinaIP.mrs','url'=>'https://cdn.jsdelivr.net/gh/DustinWin/ruleset_geodata@mihomo-ruleset/cnip.mrs','interval'=>86400},
   'Lan' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Lan.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/lan.clash.yaml','interval'=>86400}
 }
 

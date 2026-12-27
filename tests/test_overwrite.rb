@@ -94,6 +94,14 @@ Dir.mktmpdir('openclash-test-') do |dir|
   raise 'service rules must precede generic providers' unless rules[0, 6] ==
     ['RULE-SET,BlockiOSUpdate,BlockiOSUpdate', 'RULE-SET,AppleIntelligence,Apple Intelligence',
       'RULE-SET,AppleNews,Apple News', 'RULE-SET,Antigravity,Antigravity', 'RULE-SET,Grok,Grok', 'RULE-SET,X,X']
+  raise 'mainland rules must follow services and precede Final' unless rules.last(5) ==
+    ['RULE-SET,Lan,DIRECT', 'RULE-SET,ChinaDomain,DIRECT', 'RULE-SET,ChinaIP,DIRECT,no-resolve',
+     'GEOIP,CN,DIRECT,no-resolve', 'MATCH,Final']
+  {'ChinaDomain' => ['domain', 'cn.mrs'], 'ChinaIP' => ['ipcidr', 'cnip.mrs']}.each do |name, (kind, file)|
+    provider = c.fetch('rule-providers').fetch(name)
+    raise "invalid mainland provider #{name}" unless provider.values_at('type', 'behavior', 'format', 'interval') ==
+      ['http', kind, 'mrs', 86400] && provider.fetch('url').end_with?("/#{file}")
+  end
   raise 'final rule changed' unless rules.last == 'MATCH,Final'
   raise 'overwrite did not apply rules' unless c['rules'] == rules
   rules.grep(/^RULE-SET,/).each do |rule|
