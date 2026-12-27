@@ -24,6 +24,18 @@ rules:
   - RULE-SET,DeepSeek,DeepSeek
   - RULE-SET,PayPal,PayPal
   - RULE-SET,Link,Link
+  - RULE-SET,WeRead,微信读书,no-resolve
+  - RULE-SET,QQ,QQ,no-resolve
+  - RULE-SET,Pinduoduo,拼多多,no-resolve
+  - RULE-SET,Fanqie,番茄小说,no-resolve
+  - RULE-SET,Xiaohongshu,小红书,no-resolve
+  - RULE-SET,Vistopia,看理想,no-resolve
+  - RULE-SET,Douyin,抖音,no-resolve
+  - RULE-SET,Alipay,支付宝,no-resolve
+  - RULE-SET,MiHome,米家,no-resolve
+  - RULE-SET,BOC,中国银行,no-resolve
+  - RULE-SET,ABCChina,中国农业银行,no-resolve
+  - RULE-SET,CMBLife,掌上生活,no-resolve
   - RULE-SET,WeChat,WeChat
   - RULE-SET,WSJ,WSJ
   - RULE-SET,Economist,Economist

@@ -40,6 +40,31 @@ Dir.mktmpdir('openclash-test-') do |dir|
     raise "#{name} provider is invalid" unless provider['type'] == 'http' && provider['behavior'] == 'classical' && provider['url'].end_with?('.clash.yaml')
   end
   rules = YAML.load_file(rules_path).fetch('rules')
+  direct_apps = {
+    'QQ' => ['QQ', 'qq'],
+    'Pinduoduo' => ['拼多多', 'pinduoduo'],
+    'Fanqie' => ['番茄小说', 'fanqie'],
+    'Xiaohongshu' => ['小红书', 'xiaohongshu'],
+    'Vistopia' => ['看理想', 'vistopia'],
+    'Douyin' => ['抖音', 'douyin'],
+    'Alipay' => ['支付宝', 'alipay'],
+    'MiHome' => ['米家', 'mihome'],
+    'WeRead' => ['微信读书', 'weread'],
+    'BOC' => ['中国银行', 'boc'],
+    'ABCChina' => ['中国农业银行', 'abchina'],
+    'CMBLife' => ['掌上生活', 'cmblife'],
+  }
+  direct_apps.each do |name, (label, slug)|
+    group = groups.fetch(label)
+    raise "invalid #{name} policy" unless group['type'] == 'select' && group['proxies'].first == 'DIRECT'
+    raise "invalid #{name} icon" unless group['icon'].end_with?("/Icon/#{name}.png")
+    provider = c.fetch('rule-providers').fetch(name)
+    raise "invalid #{name} provider" unless provider.values_at('type', 'behavior', 'format', 'url', 'interval') ==
+      ['http', 'classical', 'text', "https://raw.githubusercontent.com/Aioneas/Surge/main/List/#{slug}.list", 86400]
+    rule = "RULE-SET,#{name},#{label},no-resolve"
+    raise "invalid #{name} priority" unless rules.count(rule) == 1 && rules.index(rule) < rules.index('RULE-SET,Global,Proxies')
+  end
+  raise 'WeRead must precede QQ' unless rules.index('RULE-SET,WeRead,微信读书,no-resolve') < rules.index('RULE-SET,QQ,QQ,no-resolve')
   %w[Muse Facebook].each do |name|
     raise "invalid #{name} selector" unless groups.fetch(name)['proxies'] == %w[Proxies HK JP SG TW US]
     provider = c.fetch('rule-providers').fetch(name)

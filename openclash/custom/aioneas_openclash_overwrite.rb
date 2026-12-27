@@ -63,6 +63,18 @@ groups << {'name' => 'GitHub', 'type' => 'select', 'proxies' => ['Proxies', 'DIR
 groups << {'name' => 'PayPal', 'type' => 'select', 'proxies' => ['Proxies', 'DIRECT', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Link', 'type' => 'select', 'proxies' => ['PayPal', 'Proxies', 'DIRECT', 'HK', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'WeChat', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => 'QQ', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '拼多多', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '番茄小说', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '小红书', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '看理想', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '抖音', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '支付宝', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '米家', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '微信读书', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '中国银行', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '中国农业银行', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
+groups << {'name' => '掌上生活', 'type' => 'select', 'proxies' => ['DIRECT', 'HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'WSJ', 'type' => 'select', 'proxies' => ['HK', 'Proxies', 'JP', 'SG', 'TW', 'US']}
 groups << {'name' => 'Economist', 'type' => 'select', 'proxies' => ['SG', 'Proxies', 'HK', 'JP', 'TW', 'US', 'DIRECT']}
 groups << {'name' => 'NewYorkTimes', 'type' => 'select', 'proxies' => ['SG', 'Proxies', 'HK', 'JP', 'TW', 'US', 'DIRECT']}
@@ -102,6 +114,18 @@ group_icons = {
   "PayPal" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/PayPal.png",
   "Link" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Link.png",
   "WeChat" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/WeChat_AppStore.png?v=20260516f",
+  "QQ" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/QQ.png",
+  "拼多多" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Pinduoduo.png",
+  "番茄小说" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Fanqie.png",
+  "小红书" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Xiaohongshu.png",
+  "看理想" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Vistopia.png",
+  "抖音" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Douyin.png",
+  "支付宝" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Alipay.png",
+  "米家" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/MiHome.png",
+  "微信读书" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/WeRead.png",
+  "中国银行" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BOC.png",
+  "中国农业银行" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/ABCChina.png",
+  "掌上生活" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/CMBLife.png",
   "WSJ" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/WSJ_AppStore.png?v=20260516f",
   "Economist" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Economist.png?v=20260411b",
   "NewYorkTimes" => "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/NewYorkTimes.png?v=20260411b",
@@ -144,6 +168,18 @@ value['rule-providers'] = {
   'PayPal' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/PayPal.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/paypal.clash.yaml','interval'=>86400},
   'Link' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Link.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/link.clash.yaml','interval'=>86400},
   'WeChat' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/WeChat.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/wechat.clash.yaml','interval'=>86400},
+  'QQ' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/QQ.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/qq.list','interval'=>86400},
+  'Pinduoduo' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Pinduoduo.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/pinduoduo.list','interval'=>86400},
+  'Fanqie' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Fanqie.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/fanqie.list','interval'=>86400},
+  'Xiaohongshu' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Xiaohongshu.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/xiaohongshu.list','interval'=>86400},
+  'Vistopia' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Vistopia.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/vistopia.list','interval'=>86400},
+  'Douyin' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Douyin.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/douyin.list','interval'=>86400},
+  'Alipay' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/Alipay.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/alipay.list','interval'=>86400},
+  'MiHome' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/MiHome.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/mihome.list','interval'=>86400},
+  'WeRead' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/WeRead.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/weread.list','interval'=>86400},
+  'BOC' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/BOC.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/boc.list','interval'=>86400},
+  'ABCChina' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/ABCChina.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/abchina.list','interval'=>86400},
+  'CMBLife' => {'type'=>'http','behavior'=>'classical','format'=>'text','path'=>'./rule_provider/CMBLife.list','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/cmblife.list','interval'=>86400},
   'WSJ' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/WSJ.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/wsj.clash.yaml','interval'=>86400},
   'Economist' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/Economist.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/economist.clash.yaml','interval'=>86400},
   'NewYorkTimes' => {'type'=>'http','behavior'=>'classical','path'=>'./rule_provider/NewYorkTimes.yaml','url'=>'https://raw.githubusercontent.com/Aioneas/Surge/main/List/newyorktimes.clash.yaml','interval'=>86400},
