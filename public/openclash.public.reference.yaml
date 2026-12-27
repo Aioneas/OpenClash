@@ -118,51 +118,51 @@ proxy-groups:
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: QQ
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/QQ.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/QQ.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 拼多多
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Pinduoduo.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Pinduoduo.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 番茄小说
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Fanqie.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Fanqie.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 小红书
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Xiaohongshu.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Xiaohongshu.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 看理想
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Vistopia.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Vistopia.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 抖音
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Douyin.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Douyin.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 支付宝
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Alipay.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Alipay.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 米家
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/MiHome.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/MiHome.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 微信读书
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/WeRead.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/WeRead.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 中国银行
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BOC.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/BOC.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 中国农业银行
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/ABCChina.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/ABCChina.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 掌上生活
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/CMBLife.png?v=glyph1
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/CMBLife.png?v=glyph2
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: WSJ
