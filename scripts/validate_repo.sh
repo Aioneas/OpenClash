@@ -32,7 +32,7 @@ else
 fi
 
 echo "[4/5] rule-provider and rule consistency"
-required_providers="BlockiOSUpdate AppleIntelligence AppleNews X Grok Antigravity YouTube Disney HBOMax Netflix Bahamut BiliBili Spotify Steam Telegram Google Microsoft GitHub OpenAI Claude DeepSeek PayPal Link WeChat WSJ Economist NewYorkTimes Caixin Apple Speedtest Global Pixiv China Lan"
+required_providers="BlockiOSUpdate AppleIntelligence AppleNews X Muse Facebook Grok Antigravity YouTube Disney HBOMax Netflix Bahamut BiliBili Spotify Steam Telegram Google Microsoft GitHub OpenAI Claude DeepSeek PayPal Link WeChat WSJ Economist NewYorkTimes Caixin Apple Speedtest Global Pixiv China Lan"
 
 for name in $required_providers; do
   grep -q "'$name' =>" openclash/custom/aioneas_openclash_overwrite.rb || {
@@ -45,7 +45,7 @@ for name in $required_providers; do
   }
 done
 
-required_static_groups="BlockiOSUpdate Proxies Final Google Apple X Grok Antigravity OpenAI Claude DeepSeek YouTube Netflix Disney HBOMax Bahamut BiliBili Spotify Steam Telegram Microsoft GitHub PayPal Link WeChat WSJ Economist NewYorkTimes Caixin Speedtest"
+required_static_groups="BlockiOSUpdate Proxies Final Google Apple X Muse Facebook Grok Antigravity OpenAI Claude DeepSeek YouTube Netflix Disney HBOMax Bahamut BiliBili Spotify Steam Telegram Microsoft GitHub PayPal Link WeChat WSJ Economist NewYorkTimes Caixin Speedtest"
 for name in $required_static_groups; do
   grep -q "'name' => '$name'" openclash/custom/aioneas_openclash_overwrite.rb || {
     echo "missing proxy-group in overwrite script: $name"

@@ -40,6 +40,15 @@ Dir.mktmpdir('openclash-test-') do |dir|
     raise "#{name} provider is invalid" unless provider['type'] == 'http' && provider['behavior'] == 'classical' && provider['url'].end_with?('.clash.yaml')
   end
   rules = YAML.load_file(rules_path).fetch('rules')
+  %w[Muse Facebook].each do |name|
+    raise "invalid #{name} selector" unless groups.fetch(name)['proxies'] == %w[Proxies HK JP SG TW US]
+    provider = c.fetch('rule-providers').fetch(name)
+    raise "invalid #{name} provider" unless provider.values_at('type', 'behavior', 'format', 'url') ==
+      ['http', 'classical', 'text', "https://raw.githubusercontent.com/Aioneas/Surge/main/List/#{name.downcase}.list"]
+  end
+  raise 'Muse must precede shared Meta domains and Global' unless
+    rules.index('RULE-SET,Muse,Muse') < rules.index('RULE-SET,Facebook,Facebook') &&
+    rules.index('RULE-SET,Facebook,Facebook') < rules.index('RULE-SET,Global,Proxies')
   antigravity = groups.fetch('Antigravity')
   raise 'invalid Antigravity policy' unless antigravity['type'] == 'select' &&
     antigravity['proxies'] == %w[HK Proxies JP SG TW US] && antigravity['icon'].end_with?('/Antigravity.png')

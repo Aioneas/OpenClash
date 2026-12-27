@@ -5,6 +5,8 @@ rules:
   - RULE-SET,Antigravity,Antigravity
   - RULE-SET,Grok,Grok
   - RULE-SET,X,X
+  - RULE-SET,Muse,Muse
+  - RULE-SET,Facebook,Facebook
   - RULE-SET,YouTube,YouTube
   - RULE-SET,Disney,Disney
   - RULE-SET,HBOMax,HBOMax

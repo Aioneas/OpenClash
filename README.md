@@ -62,6 +62,8 @@ README.md
   - `Apple Intelligence`（默认 `US`）
   - `Apple News`（默认 `US`，使用 iOS 专用域名清单）
   - `X`
+  - `Muse`（Meta AI 服务，优先匹配）
+  - `Facebook`（登录、消息及共享 CDN）
   - `Grok`（含 Grok Bot 的共享服务地址）
   - `Antigravity`（默认 `HK`，规则先于通用 Google 分流）
   - `OpenAI`

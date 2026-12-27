@@ -33,6 +33,14 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/X.png
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
+  - name: Muse
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Muse.png
+    type: select
+    proxies: [Proxies, HK, JP, SG, TW, US]
+  - name: Facebook
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Facebook.png
+    type: select
+    proxies: [Proxies, HK, JP, SG, TW, US]
   - name: Grok
     icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Grok.png
     type: select
