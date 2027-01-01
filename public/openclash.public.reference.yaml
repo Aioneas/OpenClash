@@ -34,11 +34,11 @@ proxy-groups:
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
   - name: Muse
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Muse.png
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Muse.png
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
   - name: Facebook
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Facebook.png
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Facebook.png
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
   - name: Grok
@@ -98,7 +98,7 @@ proxy-groups:
     type: select
     proxies: [Proxies, HK, JP, SG, TW, US]
   - name: Microsoft
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Microsoft.png
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Microsoft.png
     type: select
     proxies: [Proxies, DIRECT, HK, JP, SG, TW, US]
   - name: GitHub
@@ -110,7 +110,7 @@ proxy-groups:
     type: select
     proxies: [Proxies, DIRECT, HK, JP, SG, TW, US]
   - name: Link
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Link.png
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Link.png
     type: select
     proxies: [PayPal, Proxies, DIRECT, HK, JP, SG, TW, US]
   - name: WeChat
@@ -118,7 +118,7 @@ proxy-groups:
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: QQ
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/QQ.png?v=glyph2
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/QQ.png
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 拼多多
@@ -126,7 +126,7 @@ proxy-groups:
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 番茄小说
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/Fanqie.png?v=glyph2
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Fanqie.png
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 小红书
@@ -134,7 +134,7 @@ proxy-groups:
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 看理想
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/Vistopia.png?v=glyph2
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Vistopia.png
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 抖音
@@ -150,7 +150,7 @@ proxy-groups:
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 微信读书
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/WeRead.png?v=glyph2
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/WeRead.png
     type: select
     proxies: [DIRECT, HK, Proxies, JP, SG, TW, US]
   - name: 中国银行
@@ -170,15 +170,15 @@ proxy-groups:
     type: select
     proxies: [HK, Proxies, JP, SG, TW, US]
   - name: Economist
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Economist.png?v=20260411b
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Economist.png
     type: select
     proxies: [SG, Proxies, HK, JP, TW, US, DIRECT]
   - name: NewYorkTimes
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/NewYorkTimes.png?v=20260411b
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/NewYorkTimes.png
     type: select
     proxies: [SG, Proxies, HK, JP, TW, US, DIRECT]
   - name: Caixin
-    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Caixin.png?v=20260411a
+    icon: https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/Caixin.png
     type: select
     proxies: [SG, Proxies, HK, JP, TW, US, DIRECT]
   - name: Speedtest

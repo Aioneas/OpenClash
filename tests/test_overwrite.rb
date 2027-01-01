@@ -57,7 +57,12 @@ Dir.mktmpdir('openclash-test-') do |dir|
   direct_apps.each do |name, (label, slug)|
     group = groups.fetch(label)
     raise "invalid #{name} policy" unless group['type'] == 'select' && group['proxies'].first == 'DIRECT'
-    raise "invalid #{name} icon" unless group['icon'] == "https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/#{name}.png?v=glyph2"
+    expected_icon = if %w[QQ Fanqie Vistopia WeRead].include?(name)
+      "https://raw.githubusercontent.com/Aioneas/Surge/main/Icon/Rounded2027/#{name}.png"
+    else
+      "https://raw.githubusercontent.com/Aioneas/Surge/refs/heads/main/Icon/#{name}.png?v=glyph2"
+    end
+    raise "invalid #{name} icon" unless group['icon'] == expected_icon
     provider = c.fetch('rule-providers').fetch(name)
     raise "invalid #{name} provider" unless provider.values_at('type', 'behavior', 'format', 'url', 'interval') ==
       ['http', 'classical', 'text', "https://raw.githubusercontent.com/Aioneas/Surge/main/List/#{slug}.list", 86400]
